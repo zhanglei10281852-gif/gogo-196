@@ -1,0 +1,6 @@
+slowcoach
+slowcoach.exe
+probe.exe
+/out/
+*.test
+.cache/
