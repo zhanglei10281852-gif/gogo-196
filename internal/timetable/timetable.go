@@ -106,7 +106,9 @@ func (t *Table) From(code string) []Point {
 	if !ok {
 		return nil
 	}
-	return t.points[held[0]:held[1]]
+	out := make([]Point, held[1]-held[0])
+	copy(out, t.points[held[0]:held[1]])
+	return out
 }
 
 // Count is how many calls there are at a station.
